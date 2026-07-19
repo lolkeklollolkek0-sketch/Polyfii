@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Polyfi Lite</title>
+
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+    <h1>
+        Polyfi Lite
+    </h1>
+
+</header>
+
+
+
+<nav>
+
+    <button class="tab-button">
+        Главная
+    </button>
+
+    <button class="tab-button">
+        Задания
+    </button>
+
+    <button class="tab-button">
+        Профиль
+    </button>
+
+</nav>
+
+
+
+
+<main>
+
+
+    <div id="section-home">
+
+        <h2>
+            Главная
+        </h2>
+
+        <p>
+            Добро пожаловать в Polyfi Lite
+        </p>
+
+    </div>
+
+
+
+
+
+    <div id="section-tasks">
+
+
+        <h2>
+            Задания
+        </h2>
+
+
+        <div id="category-screen">
+
+
+            <h3>
+                Выбери категорию
+            </h3>
+
+
+            <div class="category-container">
+
+
+                <div class="category-card" data-category="image">
+
+                    По картинке
+
+                </div>
+
+
+
+                <div class="category-card" data-category="story">
+
+                    С предысторией
+
+                </div>
+
+
+
+                <div class="category-card" data-category="bug">
+
+                    Найди ошибку
+
+                </div>
+
+
+
+                <div class="category-card" data-category="random">
+
+                    Случайное
+
+                </div>
+
+
+            </div>
+
+
+        </div>
+
+
+
+
+
+        <div id="task-screen" class="hidden">
+
+
+            <h3 id="task-number">
+                Задание 1
+            </h3>
+
+
+            <p id="task-text">
+
+            </p>
+
+
+
+            <input id="task-input" type="text" placeholder="Твой ответ">
+
+
+
+            <button id="check-task">
+
+                Проверить
+
+            </button>
+
+
+
+            <p id="task-result">
+
+            </p>
+
+
+        </div>
+
+
+
+
+
+        <div id="finish-screen" class="hidden">
+
+
+            <h3>
+                Пройдено! 🎉
+            </h3>
+
+
+            <p id="final-score">
+
+            </p>
+
+
+
+            <button id="back-categories">
+
+                Вернуться к категориям
+
+            </button>
+
+
+        </div>
+
+
+
+    </div>
+
+
+
+
+
+
+    <div id="section-profile">
+
+        <h2>
+            Профиль
+        </h2>
+
+        <p>
+            Здесь будет профиль пользователя
+        </p>
+
+    </div>
+
+
+</main>
+
+
+
+
+
+<script src="app.js"></script>
+
+<script src="storage.js"></script>
+
+<script src="tasks-data.js"></script>
+
+<script src="tasks.js"></script>
+
+</body>
+
+</html>
